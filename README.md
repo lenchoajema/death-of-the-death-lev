@@ -42,18 +42,18 @@ death-of-the-death-lev/
 └── docs/
     └── manuscript_draft.tex              # LaTeX manuscript source
 ```
-Reproducing the Simulations
-Option 1: One-Click Cloud Execution (Recommended)
+## Reproducing the Simulations
+### Option 1: One-Click Cloud Execution (Recommended)
 Click the Open in Colab badge at the top of this page and select Runtime → Run all to execute all 30,000 multi-scenario trajectories and download the zipped CSV/PNG bundle.
 
-Option 2: Local Execution
+### Option 2: Local Execution
 Bash
 git clone [https://github.com/lenchoajema/death-of-the-death-lev.git](https://github.com/lenchoajema/death-of-the-death-lev.git)
 cd death-of-the-death-lev
 pip install -r requirements.txt
 python src/lev_monte_carlo.py
-Citation
-If you reference this model or simulation code, please cite:
+## Citation
+### If you reference this model or simulation code, please cite:
 ```
 @misc{ajema2026deathofthedeath,
   author       = {Ajema, Lencho},
