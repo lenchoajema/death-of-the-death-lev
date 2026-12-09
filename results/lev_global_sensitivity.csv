@@ -1,0 +1,4 @@
+Parameter,PRCC (vs. h_2041),Sobol First-Order (S_i)
+eta (Deployment Rate),-0.568,0.0479
+R_max (Repair Ceiling),-0.9027,0.5285
+t_0 (Clinical Lag),0.8474,0.382
