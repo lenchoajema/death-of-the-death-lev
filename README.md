@@ -2,7 +2,42 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lenchoajema/death-of-the-death-lev/blob/main/notebooks/lev_monte_carlo.ipynb)
 
-Quantitative trajectory modeling and Monte Carlo sensitivity analysis evaluating Longevity Escape Velocity (LEV) and neuro-preservation across the 2026–2041 window.
+**Author:** Lencho Ajema  
+**Discipline:** Computational Systems Biology, AI-Driven Longevity & Neuro-Engineering  
+**Target Horizon:** 2026–2041 ($\Delta t^* \le 15\text{ years}$)
 
-# death-of-the-death-lev
-Setting up a clean, reproducible GitHub repository linked directly to Google Colab allows professors and grant reviewers to inspect the "Death of the Death" documentation and run the modified Gompertz–Makeham Monte Carlo simulation in one click without local installation.
+---
+
+## Overview
+This repository hosts the dynamical modeling code, stochastic Monte Carlo simulations, global sensitivity analyses, and manuscript documentation for *"Death of the Death: Computational Convergence, Longevity Escape Velocity, and the 15-Year Horizon (2026–2041) for Functional Mortality Eradication."*
+
+The framework couples classical human actuarial mortality laws (Gompertz–Makeham) with logistic therapeutic adoption, oncogenic safety ceilings ($R_{\max}$), and information-theoretic neuro-preservation ($\Phi_{\text{BCI}}$) to evaluate the boundary conditions required for Longevity Escape Velocity ($dh/dt \le 0$).
+
+---
+
+## Key Preliminary Findings ($N = 10,000$ Baseline Trajectories)
+* **Probability of Achieving LEV by 2041:** `67.48%`
+* **Probability of Achieving LEV by 2066:** `68.30%`
+* **Median Year of LEV Onset:** `2034.0`
+* **Primary Translational Bottleneck:** Maximum biological repair ceiling ($R_{\max} \ge 0.75$) and clinical inflection lag ($t_0$) dominate 2041 mortality hazard variance over raw discovery velocity ($\eta$), as quantified via Partial Rank Correlation Coefficients (PRCC) and First-Order Sobol indices ($S_i$).
+
+---
+
+## Repository Structure
+
+```text
+death-of-the-death-lev/
+├── README.md                             # Project overview, equations, and Colab launcher
+├── requirements.txt                      # Python dependencies (numpy, pandas, matplotlib, scipy)
+├── notebooks/
+│   └── lev_monte_carlo.ipynb             # Interactive Google Colab notebook (Baseline + Sensitivity)
+├── src/
+│   └── lev_monte_carlo.py                # Standalone simulation script
+├── results/
+│   ├── lev_simulation_results.csv        # 10,000 baseline Monte Carlo parameter & survival draws
+│   ├── lev_multi_scenario_summary.csv    # Conservative vs. Baseline vs. AI-Accelerated metrics
+│   ├── lev_global_sensitivity.csv        # PRCC and First-Order Sobol sensitivity indices
+│   ├── lev_monte_carlo_preliminary.png   # Figure 1: Hazard fan chart & bottleneck phase space (300 DPI)
+│   └── lev_multi_scenario_sensitivity.png # Figure 2: Multi-scenario curves & sensitivity tornado plot (300 DPI)
+└── docs/
+    └── manuscript_draft.tex              # LaTeX manuscript source
