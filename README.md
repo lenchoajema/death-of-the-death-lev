@@ -64,10 +64,3 @@ python src/lev_monte_carlo.py
   howpublished = {\url{[https://github.com/lenchoajema/death-of-the-death-lev](https://github.com/lenchoajema/death-of-the-death-lev)}}
 }
 ```
-```
-<ElicitationsGroup message="To finalize your manuscript and start sharing with professors:">
-  <Elicitation label="Write the Discussion, Limitations, and Conclusion sections in LaTeX" query="Write the formal LaTeX Discussion, Limitations, and Conclusion sections for my 'Death of the Death' paper addressing the R_max oncogenic bottleneck, clinical trial latency, and neuro-preservation failsafe."/>
-  <Elicitation label="Compile the complete Overleaf LaTeX manuscript into one file" query="Assemble all sections (Title, Abstract, Introduction, Methods, Results, Discussion, Conclusion, and BibTeX references) into a single complete Overleaf LaTeX document."/>
-  <Elicitation label="Draft tailored outreach emails to longevity professors" query="Draft 3 tailored cold outreach emails under 150 words to send to Aubrey de Grey (LEV Foundation), Vadim Gladyshev (Harvard), and Michael Levin (Tufts) sharing my preprint and Colab simulation."/>
-</ElicitationsGroup>
-```
